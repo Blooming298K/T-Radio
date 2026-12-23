@@ -134,11 +134,11 @@ app/src/main/java/com/blooming298k/tradio/
   dialog、toast 与发丝线遵循的设计规范。
 - **Digital Numbers Font** — LED 频率数字（子集化为数字 + 点）。
 - **Terrarum Sans Bitmap** — FM 标牌与刻度盘台名。
-- 预置电台流版权归各广播方所有。
+- 希望诸位朋友多多提供Issues与Pull Requests。
 
 ## 📄 许可证
 
-原创代码以 **MIT 许可证** 发布 — 见 [LICENSE](LICENSE)。
+原创代码以 **MITNC-1.0 许可证** 发布 — 见 [LICENSE](LICENSE)。
 Copyright (c) 2026 Peter Lai (Blooming298K)。致谢中列出的第三方组件保留各自许可证。
 
 ## ⚠️ 免责声明
@@ -147,4 +147,4 @@ Copyright (c) 2026 Peter Lai (Blooming298K)。致谢中列出的第三方组件�
 2. 本项目软件内置的电台 m3u8 链接经公开渠道获取，其版权归属方为电台所属的广播机构。
 ---
 
-<p align="center"><sub>Package <code>com.blooming298k.tradio</code> · Android 11–17 · MIT © 2026 Peter Lai (Blooming298K)</sub></p>
+<p align="center"><sub>Package <code>com.blooming298k.tradio</code> · Android 11–17 · MITNC-1.0 © 2026 Peter Lai (Blooming298K)</sub></p>
