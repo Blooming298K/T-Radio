@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108" width="432" height="432"><defs>
+<linearGradient id="bgG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F5EFE3"/><stop offset="1" stop-color="#DFD6C1"/></linearGradient>
+<linearGradient id="slatG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#121A52"/><stop offset="0.42" stop-color="#202A74"/><stop offset="1" stop-color="#344096"/></linearGradient>
+<linearGradient id="chromeG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5F617D"/><stop offset="0.42" stop-color="#EEF0F6"/><stop offset="0.72" stop-color="#8C8EA8"/><stop offset="1" stop-color="#555773"/></linearGradient>
+<radialGradient id="ballG" cx="0.35" cy="0.3" r="0.9"><stop offset="0" stop-color="#FCFCFE"/><stop offset="0.45" stop-color="#BEC0CA"/><stop offset="0.8" stop-color="#787A8C"/><stop offset="1" stop-color="#505264"/></radialGradient>
+<radialGradient id="knobSh" cx="0.5" cy="0.5" r="0.5"><stop offset="0.72" stop-color="#0A0E28" stop-opacity="0.30"/><stop offset="0.86" stop-color="#0A0E28" stop-opacity="0.16"/><stop offset="1" stop-color="#0A0E28" stop-opacity="0"/></radialGradient>
+<linearGradient id="ringG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#CDCFD7"/><stop offset="1" stop-color="#696B76"/></linearGradient>
+<radialGradient id="sphereG" cx="0.38" cy="0.32" r="0.95"><stop offset="0" stop-color="#FFFFFF"/><stop offset="0.5" stop-color="#F9F8F9"/><stop offset="0.82" stop-color="#E7E4E7"/><stop offset="1" stop-color="#C6C2C8"/></radialGradient>
+<radialGradient id="dotO" cx="0.35" cy="0.3" r="0.9"><stop offset="0" stop-color="#FF966E"/><stop offset="0.7" stop-color="#F06E47"/><stop offset="1" stop-color="#DE4F2E"/></radialGradient>
+<radialGradient id="dotG" cx="0.35" cy="0.3" r="0.9"><stop offset="0" stop-color="#BEE678"/><stop offset="0.7" stop-color="#8FC43F"/><stop offset="1" stop-color="#6FA827"/></radialGradient>
+</defs><g transform="translate(54,54) scale(0.084375) translate(-512,-530)"><g transform="rotate(-11.54 320 350)">
+<rect x="320" y="342" width="463.70" height="16" rx="8" fill="url(#chromeG)"/>
+<circle cx="783.70" cy="350" r="16" fill="url(#ballG)"/>
+</g>
+<circle cx="320" cy="350" r="22" fill="url(#ballG)"/>
+<rect x="220" y="364" width="584" height="420" rx="56" fill="#4A61D0"/>
+<rect x="221.5" y="365.5" width="581" height="417" rx="54.5" fill="none" stroke="#101842" stroke-opacity="0.18" stroke-width="2"/>
+<rect x="223" y="367" width="578" height="414" rx="53" fill="none" stroke="#BECDDF" stroke-opacity="0.10" stroke-width="2.4"/>
+<rect x="392.59" y="430.23" width="94.83" height="9.09" rx="4.55" fill="url(#slatG)"/>
+<rect x="393.59" y="437.12" width="92.83" height="1.6" rx="0.8" fill="#7E92D2" opacity="0.23"/>
+<rect x="353.48" y="448.65" width="173.05" height="9.09" rx="4.55" fill="url(#slatG)"/>
+<rect x="354.48" y="455.54" width="171.05" height="1.6" rx="0.8" fill="#7E92D2" opacity="0.23"/>
+<rect x="330.98" y="467.07" width="218.04" height="9.09" rx="4.55" fill="url(#slatG)"/>
+<rect x="331.98" y="473.96" width="216.04" height="1.6" rx="0.8" fill="#7E92D2" opacity="0.23"/>
+<rect x="315.27" y="485.49" width="249.45" height="9.09" rx="4.55" fill="url(#slatG)"/>
+<rect x="316.27" y="492.38" width="247.45" height="1.6" rx="0.8" fill="#7E92D2" opacity="0.23"/>
+<rect x="303.80" y="503.92" width="272.40" height="9.09" rx="4.55" fill="url(#slatG)"/>
+<rect x="304.80" y="510.81" width="270.40" height="1.6" rx="0.8" fill="#7E92D2" opacity="0.23"/>
+<rect x="296.25" y="522.34" width="287.50" height="9.09" rx="4.55" fill="url(#slatG)"/>
+<rect x="297.25" y="529.23" width="285.50" height="1.6" rx="0.8" fill="#7E92D2" opacity="0.23"/>
+<rect x="291.42" y="540.76" width="297.17" height="9.09" rx="4.55" fill="url(#slatG)"/>
+<rect x="292.42" y="547.65" width="295.17" height="1.6" rx="0.8" fill="#7E92D2" opacity="0.23"/>
+<rect x="289.00" y="559.18" width="302.00" height="9.09" rx="4.55" fill="url(#slatG)"/>
+<rect x="290.00" y="566.07" width="300.00" height="1.6" rx="0.8" fill="#7E92D2" opacity="0.23"/>
+<rect x="289.00" y="577.60" width="302.00" height="9.09" rx="4.55" fill="url(#slatG)"/>
+<rect x="290.00" y="584.49" width="300.00" height="1.6" rx="0.8" fill="#7E92D2" opacity="0.23"/>
+<rect x="291.42" y="596.03" width="297.17" height="9.09" rx="4.55" fill="url(#slatG)"/>
+<rect x="292.42" y="602.92" width="295.17" height="1.6" rx="0.8" fill="#7E92D2" opacity="0.23"/>
+<rect x="296.25" y="614.45" width="287.50" height="9.09" rx="4.55" fill="url(#slatG)"/>
+<rect x="297.25" y="621.34" width="285.50" height="1.6" rx="0.8" fill="#7E92D2" opacity="0.23"/>
+<rect x="303.80" y="632.87" width="272.40" height="9.09" rx="4.55" fill="url(#slatG)"/>
+<rect x="304.80" y="639.76" width="270.40" height="1.6" rx="0.8" fill="#7E92D2" opacity="0.23"/>
+<rect x="315.27" y="651.29" width="249.45" height="9.09" rx="4.55" fill="url(#slatG)"/>
+<rect x="316.27" y="658.18" width="247.45" height="1.6" rx="0.8" fill="#7E92D2" opacity="0.23"/>
+<rect x="330.98" y="669.71" width="218.04" height="9.09" rx="4.55" fill="url(#slatG)"/>
+<rect x="331.98" y="676.60" width="216.04" height="1.6" rx="0.8" fill="#7E92D2" opacity="0.23"/>
+<rect x="353.48" y="688.14" width="173.05" height="9.09" rx="4.55" fill="url(#slatG)"/>
+<rect x="354.48" y="695.03" width="171.05" height="1.6" rx="0.8" fill="#7E92D2" opacity="0.23"/>
+<rect x="392.59" y="706.56" width="94.83" height="9.09" rx="4.55" fill="url(#slatG)"/>
+<rect x="393.59" y="713.45" width="92.83" height="1.6" rx="0.8" fill="#7E92D2" opacity="0.23"/>
+<circle cx="692" cy="484" r="72.0" fill="url(#knobSh)"/>
+<circle cx="692" cy="484" r="54.0" fill="url(#ringG)"/>
+<circle cx="692" cy="484" r="51.0" fill="url(#sphereG)"/>
+<circle cx="692" cy="447.28" r="8" fill="url(#dotO)"/>
+<circle cx="690" cy="444.78" r="3" fill="#FFFFFF" opacity="0.35"/>
+<circle cx="692" cy="660" r="72.0" fill="url(#knobSh)"/>
+<circle cx="692" cy="660" r="54.0" fill="url(#ringG)"/>
+<circle cx="692" cy="660" r="51.0" fill="url(#sphereG)"/>
+<circle cx="692" cy="623.28" r="8" fill="url(#dotG)"/>
+<circle cx="690" cy="620.78" r="3" fill="#FFFFFF" opacity="0.35"/></g></svg>

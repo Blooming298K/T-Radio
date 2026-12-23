@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!--
+        只有 debug 包关硬件加速：本机模拟器的 ANGLE / SwiftShader 后端渲染本应用首帧时
+        会以 "bad color buffer handle" 崩掉整个模拟器。release 包不写这个属性，走系统默认。
+    -->
+    <application>
+        <activity
+            android:name=".MainActivity"
+            android:hardwareAccelerated="false" />
+    </application>
+</manifest>
