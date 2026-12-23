@@ -22,11 +22,6 @@
 
 ---
 
-T Radio 是一款拟物风网络收音机安卓应用（Kotlin + Jetpack Compose 手工打造）。
-主页复刻真实收音机的手感：米色纸面调谐屏、LED 频率数字、穿孔金属扬声器穹顶与两颗机加工旋钮，
-同时通过 HLS / m3u8 播放真实在线电台。每一处表面、阴影与发丝线都遵循
-[Smartisan UI Skill](https://github.com/lemonteaau/smartisan-ui-skill) 设计规范。
-
 ## ✨ 功能特性
 
 - **拟物调谐屏** — 米色纸面刻度盘（柔光 + 纸纹 + 噪点）、LED 频率数字（内置 *Digital Numbers*
