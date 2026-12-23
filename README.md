@@ -14,7 +14,7 @@
 <a href="https://developer.android.com/build/releases/gradle-plugin"><img src="https://img.shields.io/badge/AGP-9.5.1-34A853?logo=androidstudio&logoColor=white" alt="Android Gradle Plugin 9.5.1"/></a>
 <a href="https://gradle.org"><img src="https://img.shields.io/badge/Gradle-9.6.0-02303A?logo=gradle&logoColor=white" alt="Gradle 9.6.0"/></a>
 <a href="https://developer.android.com/media/media3"><img src="https://img.shields.io/badge/Media3-1.9.4-00BFA5?logo=androidauto&logoColor=white" alt="Media3 1.9.4"/></a>
-<a href="https://github.com/Blooming298K/T-Radio/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-yellow?logo=opensourceinitiative&logoColor=white" alt="MIT license"/></a>
+<a href="https://github.com/the-shop/mitnc/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MITNC--1.0-red.svg" alt="MITNC-1.0 license"/></a>
 <a href="https://github.com/lemonteaau/smartisan-ui-skill"><img src="https://img.shields.io/badge/UI-Smartisan%20UI%20Kit-5E80D0?logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTQgM2gxNnY0aC02djE0aC00VjdINHoiLz48L3N2Zz4%3D&logoColor=white" alt="Smartisan UI Kit"/></a>
 </p>
 
@@ -144,11 +144,11 @@ Built-in station names are content proper nouns and stay untranslated.
   specification every sheet, dialog, toast and hairline in this app follows.
 - **Digital Numbers Font** — LED frequency digits (subsetted to digits + dot).
 - **Terrarum Sans Bitmap** — FM plaque and on-dial station names.
-- Preset radio streams belong to their respective broadcasters.
+- Warmly Welcome Everyone present your Issues and Pull Request.
 
 ## 📄 License
 
-The original code is released under the **MIT License** — see [LICENSE](LICENSE).
+The original code is released under the **MITNC-1.0 License** — see [LICENSE](LICENSE).
 Copyright (c) 2026 Peter Lai (Blooming298K). Third-party components listed in Credits retain
 their own licenses.
 
@@ -161,4 +161,4 @@ their own licenses.
    copyrights belong to the broadcasting organizations that own the respective stations.
 ---
 
-<p align="center"><sub>Package <code>com.blooming298k.tradio</code> · Android 11–17 · MIT © 2026 Peter Lai (Blooming298K)</sub></p>
+<p align="center"><sub>Package <code>com.blooming298k.tradio</code> · Android 11–17 · MITNC-1.0 © 2026 Peter Lai (Blooming298K)</sub></p>
