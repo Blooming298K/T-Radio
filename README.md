@@ -14,14 +14,8 @@
 <a href="https://developer.android.com/build/releases/gradle-plugin"><img src="https://img.shields.io/badge/AGP-9.5.1-34A853?logo=androidstudio&logoColor=white" alt="Android Gradle Plugin 9.5.1"/></a>
 <a href="https://gradle.org"><img src="https://img.shields.io/badge/Gradle-9.6.0-02303A?logo=gradle&logoColor=white" alt="Gradle 9.6.0"/></a>
 <a href="https://developer.android.com/media/media3"><img src="https://img.shields.io/badge/Media3-1.9.4-00BFA5?logo=androidauto&logoColor=white" alt="Media3 1.9.4"/></a>
-<a href="#-languages"><img src="https://img.shields.io/badge/Languages-3-FF9800?logo=googletranslate&logoColor=white" alt="3 languages"/></a>
 <a href="https://github.com/Blooming298K/T-Radio/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-yellow?logo=opensourceinitiative&logoColor=white" alt="MIT license"/></a>
-</p>
-
-<p align="center">
 <a href="https://github.com/lemonteaau/smartisan-ui-skill"><img src="https://img.shields.io/badge/UI-Smartisan%20UI%20Kit-5E80D0?logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTQgM2gxNnY0aC02djE0aC00VjdINHoiLz48L3N2Zz4%3D&logoColor=white" alt="Smartisan UI Kit"/></a>
-<a href="https://www.deepseek.com"><img src="https://img.shields.io/badge/Harness-DeepSeek-5786FE?logo=deepseek&logoColor=white" alt="DeepSeek Harness"/></a>
-<a href="https://qwen.ai"><img src="https://img.shields.io/badge/AI-Qwen4--Max-6950EF?logo=qwen&logoColor=white" alt="Qwen4-Max"/></a>
 </p>
 
 <p align="center"><b>English</b> · <a href="README.zh-CN.md">简体中文</a></p>
