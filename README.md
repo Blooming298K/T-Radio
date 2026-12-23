@@ -4,7 +4,7 @@
 
 <h1 align="center">T Radio</h1>
 
-<p align="center"><b>An internet radio based on Smartisan OS UI Style</b></p>
+<p align="center"><b>Internet radio based on Smartisan OS UI Style</b></p>
 
 <p align="center">
 <a href="https://github.com/Blooming298K/T-Radio/releases"><img src="https://img.shields.io/badge/Release-2.0.4-4A61D0?logo=github&logoColor=white" alt="Release 2.0.4"/></a>
@@ -21,12 +21,6 @@
 <p align="center"><b>English</b> · <a href="README.zh-CN.md">简体中文</a></p>
 
 ---
-
-T Radio is a skeuomorphic internet radio for Android, hand-built with Jetpack Compose.
-It recreates the feel of a physical FM receiver — paper tuner dial, LED frequency digits,
-a perforated metal speaker dome and two machined knobs — while streaming real online
-stations over HLS / m3u8. Every surface, shadow and hairline follows the
-[Smartisan UI Skill](https://github.com/lemonteaau/smartisan-ui-skill) design specification.
 
 ## ✨ Features
 
