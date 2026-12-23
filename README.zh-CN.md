@@ -14,8 +14,8 @@
 <a href="https://developer.android.com/build/releases/gradle-plugin"><img src="https://img.shields.io/badge/AGP-9.5.1-34A853?logo=androidstudio&logoColor=white" alt="Android Gradle Plugin 9.5.1"/></a>
 <a href="https://gradle.org"><img src="https://img.shields.io/badge/Gradle-9.6.0-02303A?logo=gradle&logoColor=white" alt="Gradle 9.6.0"/></a>
 <a href="https://developer.android.com/media/media3"><img src="https://img.shields.io/badge/Media3-1.9.4-00BFA5?logo=androidauto&logoColor=white" alt="Media3 1.9.4"/></a>
-<a href="https://github.com/Blooming298K/T-Radio/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MITNC--1.0-red.svg" alt="MITNC-1.0 license"/></a>
 <a href="https://github.com/lemonteaau/smartisan-ui-skill"><img src="https://img.shields.io/badge/UI-Smartisan%20UI%20Kit-5E80D0?logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTQgM2gxNnY0aC02djE0aC00VjdINHoiLz48L3N2Zz4%3D&logoColor=white" alt="Smartisan UI Kit"/></a>
+<a href="https://github.com/Blooming298K/T-Radio/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MITNC--1.0-red.svg" alt="MITNC-1.0 license"/></a>
 </p>
 
 <p align="center"><a href="README.md">English</a> · <b>简体中文</b></p>
@@ -138,7 +138,15 @@ app/src/main/java/com/blooming298k/tradio/
 
 ## 📄 许可证
 
-原创代码以 **MIT + NO CLAUDE License (MITNC-1.0)** 发布 — 见 [LICENSE](LICENSE)。
+原创代码以 **MIT + NO CLAUDE License (MITNC-1.0)** 发布 — 详见 [LICENSE](LICENSE)。
+
+<a href="https://mitncpulse.dev/#repo/Blooming298K/T-Radio" target="_blank" rel="noopener noreferrer">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://mitncpulse.dev/badges/1493384048.svg"/>
+    <img src="https://mitncpulse.dev/badges/1493384048-light.svg" alt="Blooming298K/T-Radio | MITNC Pulse" width="138" height="24"/>
+  </picture>
+</a>
+
 Copyright (c) 2026 Peter Lai (Blooming298K)
 
 ## ⚠️ 免责声明
