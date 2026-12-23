@@ -38,8 +38,8 @@
   （同时只开一行）；长按多选批量删除。
 - **添加 / 编辑电台** — 名称、频率（87–108 提示）与 m3u8 链接置于内凹输入井；保存不跳页、不自动播放。
 - **定时关闭** — 时 / 分 / 秒滚轮带吸附、实时「HH:MM 结束」提示、归零自动暂停、随时可取消。
-- **底部面板与主题 dialog** — 符合 Smartisan 规范的 bottom sheet 与逐像素还原的主题 dialog
-  （跟随系统 / 浅色 / 深色），退场过渡冻结配色；暗色采用 *SmartisanMusic-Revived* 夜色调色板，
+- **底部面板与主题 dialog** — 符合 Smartisan UI 规范的 bottom sheet 与逐像素还原的主题 dialog
+  （跟随系统 / 浅色 / 深色），退场过渡冻结配色；暗色采用夜色调色板，
   收音机面板保持拟物蓝。
 - **Smartisan toast** — 米色渐变胶囊 + 发丝描边，完全按 UI skill 实现。
 - **播放引擎** — Media3 ExoPlayer + HLS，前台服务 + MediaSession 媒体通知（上一首 / 播放暂停 / 下一首）；
@@ -132,8 +132,8 @@ app/src/main/java/com/blooming298k/tradio/
 ## 🙏 致谢
 
 - [Smartisan UI Skill](https://github.com/lemonteaau/smartisan-ui-skill) — 本应用遵循的设计规范。
-- **Digital Numbers Font** — LED 频率数字（子集化为数字 + 点）。
-- **Terrarum Sans Bitmap** — FM 标牌与刻度盘台名。
+- [Digital Numbers Font](https://github.com/s-a/digital-numbers-font) — LED 频率数字（子集化为数字 + 点）。
+- [Terrarum Sans Bitmap](https://github.com/curioustorvald/Terrarum-sans-bitmap)  — FM 标牌与刻度盘台名。
 - 希望各位多多提供Issues与Pull Request。
 
 ## 📄 许可证

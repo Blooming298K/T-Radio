@@ -4,7 +4,7 @@
 
 <h1 align="center">T Radio</h1>
 
-<p align="center"><b>An internet radio based on Smartisan OS UI Style</b></p>
+<p align="center"><b>Internet Radio Player based on Smartisan OS UI Style</b></p>
 
 <p align="center">
 <a href="https://github.com/Blooming298K/T-Radio/releases"><img src="https://img.shields.io/badge/Release-2.0.4-4A61D0?logo=github&logoColor=white" alt="Release 2.0.4"/></a>
@@ -14,8 +14,8 @@
 <a href="https://developer.android.com/build/releases/gradle-plugin"><img src="https://img.shields.io/badge/AGP-9.5.1-34A853?logo=androidstudio&logoColor=white" alt="Android Gradle Plugin 9.5.1"/></a>
 <a href="https://gradle.org"><img src="https://img.shields.io/badge/Gradle-9.6.0-02303A?logo=gradle&logoColor=white" alt="Gradle 9.6.0"/></a>
 <a href="https://developer.android.com/media/media3"><img src="https://img.shields.io/badge/Media3-1.9.4-00BFA5?logo=androidauto&logoColor=white" alt="Media3 1.9.4"/></a>
-<a href="https://github.com/Blooming298K/T-Radio/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MITNC--1.0-red.svg" alt="MITNC-1.0 license"/></a>
 <a href="https://github.com/lemonteaau/smartisan-ui-skill"><img src="https://img.shields.io/badge/UI-Smartisan%20UI%20Kit-5E80D0?logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTQgM2gxNnY0aC02djE0aC00VjdINHoiLz48L3N2Zz4%3D&logoColor=white" alt="Smartisan UI Kit"/></a>
+<a href="https://github.com/Blooming298K/T-Radio/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MITNC--1.0-red.svg" alt="MITNC-1.0 license"/></a>
 </p>
 
 <p align="center"><b>English</b> · <a href="README.zh-CN.md">简体中文</a></p>
@@ -46,7 +46,7 @@
   auto-pause at zero, cancellable anytime.
 - **Sheets & theme dialog** — Smartisan-spec bottom sheets and a spec-exact theme dialog
   (follow system / light / dark) with frozen-palette exit transition; dark mode uses the
-  *SmartisanMusic-Revived* night palette while the radio face keeps its skeuomorphic blue.
+  night palette while the radio face keeps its skeuomorphic blue.
 - **Smartisan toasts** — cream gradient pill with hairline border, exactly per the UI skill.
 - **Playback engine** — Media3 ExoPlayer + HLS in a foreground service with a MediaSession
   media notification (prev / play-pause / next); load-failure and timeout toasts.
@@ -142,14 +142,22 @@ Built-in station names are content proper nouns and stay untranslated.
 ## 🙏 Credits
 
 - [Smartisan UI Skill](https://github.com/lemonteaau/smartisan-ui-skill) — the design
-  specification every sheet, dialog, toast and hairline in this app follows.
-- **Digital Numbers Font** — LED frequency digits (subsetted to digits + dot).
-- **Terrarum Sans Bitmap** — FM plaque and on-dial station names.
+  specification in this app follows.
+- [Digital Numbers Font](https://github.com/s-a/digital-numbers-font) — LED frequency digits (subsetted to digits + dot).
+- [Terrarum Sans Bitmap](https://github.com/curioustorvald/Terrarum-sans-bitmap) — FM plaque and on-dial station names.
 - Warmly welcome Everyone present your Issues and Pull Repuest.
 
 ## 📄 License
 
 The original code is released under the **MIT + NO CLAUDE License (MITNC-1.0)** — see [LICENSE](LICENSE).
+
+<a href="https://mitncpulse.dev/#repo/Blooming298K/T-Radio" target="_blank" rel="noopener noreferrer">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://mitncpulse.dev/badges/1493384048.svg"/>
+    <img src="https://mitncpulse.dev/badges/1493384048-light.svg" alt="Blooming298K/T-Radio | MITNC Pulse" width="138" height="24"/>
+  </picture>
+</a>
+
 Copyright (c) 2026 Peter Lai (Blooming298K). 
 
 ## ⚠️ Disclaimer
